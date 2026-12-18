@@ -1,6 +1,6 @@
-![Repository size](https://img.shields.io/github/repo-size/Airdropwin/arus-balik-card-game-20261218?color=167a91)
-![Last commit](https://img.shields.io/github/last-commit/Airdropwin/arus-balik-card-game-20261218?color=5a806d)
-![License](https://img.shields.io/github/license/Airdropwin/arus-balik-card-game-20261218?color=c99a45)
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/Airdropwin/arus-balik-card-game-20261218/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/Airdropwin/arus-balik-card-game-20261218/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
 # ARUS BALIK — The Tidebound Duel
 
